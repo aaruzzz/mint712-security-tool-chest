@@ -3,6 +3,7 @@ from udp_ping import run_udp_ping
 from traceroute_icmp import run_icmp_traceroute
 from nslookup import run_nslookup
 from whois_lookup import run_whois_lookup
+from dns_lookup import run_dns_lookup
 
 # Main menu and program entry point. Calls other modules based on user selection.
 def print_menu():
@@ -13,7 +14,8 @@ def print_menu():
     print("3) ICMP Traceroute")
     print("4) NSLookup")
     print("5) WHOIS")
-    print("6) Under Development")
+    print("6) DNS Lookup")
+    print("7) Under Development")
     print("0) Exit")
 
 # Main program loop
@@ -38,6 +40,9 @@ def main():
             print("\n/////Initializing WHOIS\\\\\\\\\\")
             run_whois_lookup()
         elif choice == "6":
+            print("\n/////Initializing DNS Lookup\\\\\\\\\\")
+            run_dns_lookup()
+        elif choice == "7":
             print("Under Development. Returning to main menu...")
         elif choice == "0":
             print("\nExiting program.\n\n")
